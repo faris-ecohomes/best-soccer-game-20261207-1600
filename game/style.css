@@ -1,0 +1,19 @@
+/* style.css — the page around the canvas: dark stands, centred pitch. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #10151d; overflow: hidden; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+main { text-align: center; }
+canvas {
+  display: block;
+  width: min(1280px, 100vw);
+  height: auto;
+  background: #2d6a4f;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+}
+#selftest { display: none; }
